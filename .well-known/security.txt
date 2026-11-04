@@ -1,0 +1,4 @@
+Contact: mailto:security@raqsi.net
+Expires: 2027-11-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://raqsi.net/.well-known/security.txt
